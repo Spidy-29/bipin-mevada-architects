@@ -5,7 +5,7 @@ interface SEOProps { title: string; description?: string; image?: string; url?: 
 export default function SEO({
   title,
   description = "BM Design Studio creates thoughtful homes in Ahmedabad, from budget-conscious residences to luxurious bungalows. Architecture for the way you live.",
-  image = "/images/logo-assets/social-media/TwitterX-Profile_400x400.png",
+  image = "https://bmdesignstudio.in/bm-design-studio-icon-512.png",
   url = "https://bmdesignstudio.in/",
   type = "website",
 }: SEOProps) {
